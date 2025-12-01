@@ -1,0 +1,7 @@
+# flutter_native_splash configuration
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/vistoralogo.png
+  android: true
+  ios: true
+  web: true
